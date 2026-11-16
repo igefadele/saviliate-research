@@ -17,7 +17,7 @@ This research package presents an end-to-end security threat model and regulator
 ## Directory Inventory
 
 ```
-SAVILIATE/paper13/
+SAVILIATE/paper13-threat-modeling-aml-payout-gateways/
 ├── README.md                                                 # Package documentation & reproduction guide
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 ├── verify_payout_ledger_hmac.py                              # Core empirical verification & benchmark script
