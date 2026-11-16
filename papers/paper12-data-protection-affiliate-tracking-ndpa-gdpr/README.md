@@ -17,7 +17,7 @@ We prove that replacing client cookies with back-end S2S postbacks does not exem
 ## Directory Inventory
 
 ```
-SAVILIATE/paper12/
+SAVILIATE/paper12-data-protection-affiliate-tracking-ndpa-gdpr/
 ├── README.md                                                   # Package documentation & reproduction guide
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 ├── verify_s2s_privacy_hashing.py                               # Core empirical verification & benchmark script
