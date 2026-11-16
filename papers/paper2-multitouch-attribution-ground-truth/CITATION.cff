@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: Counterfactual Multi-Touch Attribution in Affiliate Marketing"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige"
+    orcid: "https://orcid.org/0009-0005-7288-5188"
+    affiliation: "Saviliate / Independent"
+repository-code: "https://github.com/igefadele/saviliate/tree/main/papers/paper2-multitouch-attribution-ground-truth"
+url: "https://github.com/igefadele/saviliate"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "saviliate"
+  - "paper2-multitouch-attribution-ground-truth"
+
+preferred-citation:
+  type: article
+  title: "Counterfactual Multi-Touch Attribution in Affiliate Marketing — Resolving Heuristic Misallocation via Cooperative Game Theory and Markov Removal Effects"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige"
+      orcid: "https://orcid.org/0009-0005-7288-5188"
+      affiliation: "Saviliate / Independent"
+  year: 2026

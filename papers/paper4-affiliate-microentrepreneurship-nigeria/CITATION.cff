@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: Affiliate Marketing as Digital Youth Micro-Entrepreneurship in Nigeria"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige"
+    orcid: "https://orcid.org/0009-0005-7288-5188"
+    affiliation: "Saviliate / Independent"
+repository-code: "https://github.com/igefadele/saviliate/tree/main/papers/paper4-affiliate-microentrepreneurship-nigeria"
+url: "https://github.com/igefadele/saviliate"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "saviliate"
+  - "paper4-affiliate-microentrepreneurship-nigeria"
+
+preferred-citation:
+  type: article
+  title: "Affiliate Marketing as Digital Youth Micro-Entrepreneurship in Nigeria — Structural Drivers, Frictions, and Policy Imperatives"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige"
+      orcid: "https://orcid.org/0009-0005-7288-5188"
+      affiliation: "Saviliate / Independent"
+  year: 2026

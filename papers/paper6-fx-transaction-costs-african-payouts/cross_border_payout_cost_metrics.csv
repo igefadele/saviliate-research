@@ -1,0 +1,21 @@
+payout_value_usd,clearing_rail,fixed_fee_usd,variable_fee_pct,fx_haircut_pct,settlement_latency_days,effective_cost_wedge_pct
+20.0,Legacy SWIFT Wire,25.0,1.0,15.0,5.0,105.0
+20.0,Global Wallet (P2P Broker),5.0,4.5,12.0,3.0,38.29
+20.0,Mobile Money Aggregator,1.5,3.0,5.0,1.0,15.08
+20.0,Cryptographic Stablecoin,0.1,0.5,0.0,0.01,1.0
+50.0,Legacy SWIFT Wire,25.0,1.0,15.0,5.0,58.9
+50.0,Global Wallet (P2P Broker),5.0,4.5,12.0,3.0,25.09
+50.0,Mobile Money Aggregator,1.5,3.0,5.0,1.0,10.81
+50.0,Cryptographic Stablecoin,0.1,0.5,0.0,0.01,0.7
+100.0,Legacy SWIFT Wire,25.0,1.0,15.0,5.0,37.65
+100.0,Global Wallet (P2P Broker),5.0,4.5,12.0,3.0,20.69
+100.0,Mobile Money Aggregator,1.5,3.0,5.0,1.0,9.38
+100.0,Cryptographic Stablecoin,0.1,0.5,0.0,0.01,0.6
+250.0,Legacy SWIFT Wire,25.0,1.0,15.0,5.0,24.9
+250.0,Global Wallet (P2P Broker),5.0,4.5,12.0,3.0,18.05
+250.0,Mobile Money Aggregator,1.5,3.0,5.0,1.0,8.53
+250.0,Cryptographic Stablecoin,0.1,0.5,0.0,0.01,0.54
+500.0,Legacy SWIFT Wire,25.0,1.0,15.0,5.0,20.65
+500.0,Global Wallet (P2P Broker),5.0,4.5,12.0,3.0,17.17
+500.0,Mobile Money Aggregator,1.5,3.0,5.0,1.0,8.24
+500.0,Cryptographic Stablecoin,0.1,0.5,0.0,0.01,0.52

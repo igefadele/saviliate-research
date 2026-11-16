@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: Paper 12: Data Protection and Tracking in Affiliate Ad-Tech: Reconciling Cookie Deprecation, the Nigeria Data Protection Act (NDPA 2023), and the GDPR"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige"
+    orcid: "https://orcid.org/0009-0005-7288-5188"
+    affiliation: "Saviliate / Independent"
+repository-code: "https://github.com/igefadele/saviliate/tree/main/papers/paper12-data-protection-affiliate-tracking-ndpa-gdpr"
+url: "https://github.com/igefadele/saviliate"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "saviliate"
+  - "paper12-data-protection-affiliate-tracking-ndpa-gdpr"
+
+preferred-citation:
+  type: article
+  title: "Paper 12: Data Protection and Tracking in Affiliate Ad-Tech: Reconciling Cookie Deprecation, the Nigeria Data Protection Act (NDPA 2023), and the GDPR — Abstract Overview"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige"
+      orcid: "https://orcid.org/0009-0005-7288-5188"
+      affiliation: "Saviliate / Independent"
+  year: 2026

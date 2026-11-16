@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: Trust, Agency, and Disclosure: A Systematic Literature Synthesis of Affiliate Consumer Protection in Emerging Digital Markets"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige"
+    orcid: "https://orcid.org/0009-0005-7288-5188"
+    affiliation: "Saviliate / Independent"
+repository-code: "https://github.com/igefadele/saviliate/tree/main/papers/paper8-trust-disclosure-consumer-protection"
+url: "https://github.com/igefadele/saviliate"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "saviliate"
+  - "paper8-trust-disclosure-consumer-protection"
+
+preferred-citation:
+  type: article
+  title: "Trust, Agency, and Disclosure: A Systematic Literature Synthesis of Affiliate Consumer Protection in Emerging Digital Markets — 2. Directory Contents & Artifact Inventory"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige"
+      orcid: "https://orcid.org/0009-0005-7288-5188"
+      affiliation: "Saviliate / Independent"
+  year: 2026

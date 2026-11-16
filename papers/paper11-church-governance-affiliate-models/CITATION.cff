@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: Affiliate Models for Faith-Based Digital Creators"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige"
+    orcid: "https://orcid.org/0009-0005-7288-5188"
+    affiliation: "Saviliate / Independent"
+repository-code: "https://github.com/igefadele/saviliate/tree/main/papers/paper11-church-governance-affiliate-models"
+url: "https://github.com/igefadele/saviliate"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "saviliate"
+  - "paper11-church-governance-affiliate-models"
+
+preferred-citation:
+  type: article
+  title: "Affiliate Models for Faith-Based Digital Creators — An Ecclesiastical Governance Framework for Financial Integrity and Transparency"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige"
+      orcid: "https://orcid.org/0009-0005-7288-5188"
+      affiliation: "Saviliate / Independent"
+  year: 2026

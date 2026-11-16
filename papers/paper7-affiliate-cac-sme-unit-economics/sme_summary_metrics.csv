@@ -1,0 +1,2 @@
+num_simulations,num_cycles,W_0_baseline,cohort_size_N,mean_cac_A,sigma_cac_A,affiliate_commission_r,unit_margin_M,bankrupt_rate_A,bankrupt_rate_B,median_final_cash_A,median_final_cash_B,p10_final_cash_A,p90_final_cash_A,p10_final_cash_B,p90_final_cash_B
+10000,12,2500.0,100,22.0,10.0,30.0,60.0,0.37629999999999997,0.0,45744.0778690282,38500.0,0.0,51732.70661901859,38500.0,38500.0

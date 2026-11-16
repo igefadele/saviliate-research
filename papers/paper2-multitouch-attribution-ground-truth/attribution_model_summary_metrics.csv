@@ -1,0 +1,6 @@
+Attribution_Model,Mean_Attribution_Error_MAAE,P95_Attribution_Error,Estimated_Budget_Misallocation_Pct,Axiomatic_Efficiency,Causal_Incrementality_Correlation
+First-Touch,0.2566,0.6168,47.46,No,0.5125
+Last-Touch,0.3176,0.7215,58.75,No,0.3966
+Linear,0.1003,0.3066,18.55,Yes,0.8095
+Markov Chain,0.0,0.0,0.0,No,1.0
+Shapley Value,0.0075,0.0173,1.38,Yes,0.9858
