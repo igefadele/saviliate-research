@@ -37,13 +37,13 @@ This research package decomposes the clearing wedge into explicit administrative
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `simulate_payout_costs.py` | Python 3 | Payout cost decomposition simulation script modeling cost curves, calibration matrices, and Pareto lockup curves. |
-| `cross_border_payout_cost_metrics.csv` | CSV | Empirical dataset tracking effective cost wedges across 4 rails and transaction values $V \in [\$20, \$500]$. |
-| `figure_payment_routing_topologies.png` | PNG (300 DPI) | Architectural routing topologies across 4 clearing rails: SWIFT, PayPal, Mobile Money, and Layer-2 Stablecoins. |
-| `figure_cost_wedge_curves.png` | PNG (300 DPI) | Analytical cost wedge curves $\Omega_k(V)$ vs payout value $V$, illustrating hyperbolic fee decay. |
-| `figure_balance_lockup_probability.png` | PNG (300 DPI) | Pareto balance lockup probability across withdrawal thresholds $V_{\mathrm{min}} \in [\$1, \$100]$ and Pareto shape parameters $\gamma$. |
-| `cross_border_payout_costs_simulation.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing all proofs, cost curves, and figures. |
-| `generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
+| `scripts/simulate_payout_costs.py` | Python 3 | Payout cost decomposition simulation script modeling cost curves, calibration matrices, and Pareto lockup curves. |
+| `data/cross_border_payout_cost_metrics.csv` | CSV | Empirical dataset tracking effective cost wedges across 4 rails and transaction values $V \in [\$20, \$500]$. |
+| `figures/figure_payment_routing_topologies.png` | PNG (300 DPI) | Architectural routing topologies across 4 clearing rails: SWIFT, PayPal, Mobile Money, and Layer-2 Stablecoins. |
+| `figures/figure_cost_wedge_curves.png` | PNG (300 DPI) | Analytical cost wedge curves $\Omega_k(V)$ vs payout value $V$, illustrating hyperbolic fee decay. |
+| `figures/figure_balance_lockup_probability.png` | PNG (300 DPI) | Pareto balance lockup probability across withdrawal thresholds $V_{\mathrm{min}} \in [\$1, \$100]$ and Pareto shape parameters $\gamma$. |
+| `scripts/cross_border_payout_costs_simulation.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing all proofs, cost curves, and figures. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
 
 ---
 
@@ -55,12 +55,12 @@ This research package decomposes the clearing wedge into explicit administrative
 
 ### B. Re-running Simulation & Generating Figures
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 simulate_payout_costs.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/simulate_payout_costs.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 generate_notebook.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/generate_notebook.py
 ```
 
 ```bash

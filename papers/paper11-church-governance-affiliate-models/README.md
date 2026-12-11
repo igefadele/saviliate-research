@@ -30,12 +30,12 @@ Christian digital creators and media ministries increasingly deploy performance 
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `generate_governance_model_metrics.py` | Python 3 | Script generating compliance taxonomy metrics and publication-grade vector figures. |
-| `church_governance_bylaws_matrix.csv` | CSV | Empirical dataset tracking statutory authority, theological mandates, and risk profiles across 4 pillars. |
-| `figure_ecclesiastical_governance_pillars.png` | PNG (300 DPI) | Vector architectural diagram of the four foundational pillars of faith-based affiliate governance. |
-| `figure_fiduciary_audit_flow.png` | PNG (300 DPI) | Operational flowchart for vetting and approving commercial affiliate partnerships. |
-| `church_governance_affiliate_models.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing taxonomy tables, figures, and model bylaws. |
-| `generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
+| `scripts/generate_governance_model_metrics.py` | Python 3 | Script generating compliance taxonomy metrics and publication-grade vector figures. |
+| `data/church_governance_bylaws_matrix.csv` | CSV | Empirical dataset tracking statutory authority, theological mandates, and risk profiles across 4 pillars. |
+| `figures/figure_ecclesiastical_governance_pillars.png` | PNG (300 DPI) | Vector architectural diagram of the four foundational pillars of faith-based affiliate governance. |
+| `figures/figure_fiduciary_audit_flow.png` | PNG (300 DPI) | Operational flowchart for vetting and approving commercial affiliate partnerships. |
+| `scripts/church_governance_affiliate_models.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing taxonomy tables, figures, and model bylaws. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
 
 ---
 
@@ -47,12 +47,12 @@ Christian digital creators and media ministries increasingly deploy performance 
 
 ### B. Re-running Simulation & Generating Figures
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 generate_governance_model_metrics.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/generate_governance_model_metrics.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 generate_notebook.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/generate_notebook.py
 ```
 
 ```bash

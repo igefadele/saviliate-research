@@ -41,14 +41,14 @@ This paper establishes a parameterized synthetic benchmarking framework modeling
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `simulate_ad_fraud_benchmark.py` | Python 3 | Calibrated data generator and ML evaluation pipeline producing the 50,000-interaction dataset, metrics, and figures. |
-| `ad_fraud_synthetic_dataset.csv` | CSV | Raw row-level synthetic dataset containing 50,000 rows across 7 behavioral and graph telemetry features. |
-| `ad_fraud_benchmark_metrics.csv` | CSV | Summary evaluation table reporting Accuracy, Precision, Recall, F1, ROC-AUC, and attack-specific recall. |
-| `ad_fraud_sensitivity_analysis.csv` | CSV | Empirical records of classifier recall degradation under adversarial feature jitter ($\sigma \in [0.0, 0.5]$). |
-| `fraud_benchmark_performance.png` | PNG (300 DPI) | 4-panel publication-grade figure: ROC curves, attack-specific recall bars, evasion curves, and Gini importance. |
-| `figure_fraud_attack_taxonomy.png` | PNG (300 DPI) | Publication-grade architecture diagram showing attack vectors, feature extraction, and risk disposition. |
-| `ad_fraud_benchmark_evaluation.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing data loading, model evaluations, and plots. |
-| `generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
+| `scripts/simulate_ad_fraud_benchmark.py` | Python 3 | Calibrated data generator and ML evaluation pipeline producing the 50,000-interaction dataset, metrics, and figures. |
+| `data/ad_fraud_synthetic_dataset.csv` | CSV | Raw row-level synthetic dataset containing 50,000 rows across 7 behavioral and graph telemetry features. |
+| `data/ad_fraud_benchmark_metrics.csv` | CSV | Summary evaluation table reporting Accuracy, Precision, Recall, F1, ROC-AUC, and attack-specific recall. |
+| `data/ad_fraud_sensitivity_analysis.csv` | CSV | Empirical records of classifier recall degradation under adversarial feature jitter ($\sigma \in [0.0, 0.5]$). |
+| `figures/fraud_benchmark_performance.png` | PNG (300 DPI) | 4-panel publication-grade figure: ROC curves, attack-specific recall bars, evasion curves, and Gini importance. |
+| `figures/figure_fraud_attack_taxonomy.png` | PNG (300 DPI) | Publication-grade architecture diagram showing attack vectors, feature extraction, and risk disposition. |
+| `scripts/ad_fraud_benchmark_evaluation.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing data loading, model evaluations, and plots. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
 
 ---
 
@@ -73,12 +73,12 @@ $$\mathbb{E}[\pi_f] = (1 - d) w - d \lambda \le 0 \implies \lambda \ge \frac{w (
 ### B. Re-running the Benchmark Simulation
 Execute the simulation script to regenerate the synthetic dataset, evaluation metrics, and figures:
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 simulate_ad_fraud_benchmark.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/simulate_ad_fraud_benchmark.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 generate_notebook.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/generate_notebook.py
 ```
 
 ```bash

@@ -38,13 +38,13 @@ Small and medium-sized enterprises (SMEs) in emerging digital economies face sev
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `simulate_sme_cash_cycles.py` | Python 3 | Monte Carlo simulation script executing 10,000 firm trajectories across 12 cycles. |
-| `sme_cash_cycle_simulation_runs.csv` | CSV | Raw row-level run log tracking individual firm outcomes and cash balances. |
-| `sme_summary_metrics.csv` | CSV | Summary evaluation metrics documenting bankruptcy rates and cash percentiles. |
-| `figure_cash_conversion_cycle.png` | PNG (300 DPI) | Cash Conversion Cycle timeline comparing upfront media cash drain vs deferred affiliate settlement. |
-| `figure_sme_empirical_simulations.png` | PNG (300 DPI) | Four-panel empirical simulation figure: (A) Cash trajectories, (B) Insolvency surface, (C) Profit distributions, (D) Decision zones. |
-| `sme_unit_economics_simulation.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing all proofs, trajectories, and figures. |
-| `generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
+| `scripts/simulate_sme_cash_cycles.py` | Python 3 | Monte Carlo simulation script executing 10,000 firm trajectories across 12 cycles. |
+| `data/sme_cash_cycle_simulation_runs.csv` | CSV | Raw row-level run log tracking individual firm outcomes and cash balances. |
+| `data/sme_summary_metrics.csv` | CSV | Summary evaluation metrics documenting bankruptcy rates and cash percentiles. |
+| `figures/figure_cash_conversion_cycle.png` | PNG (300 DPI) | Cash Conversion Cycle timeline comparing upfront media cash drain vs deferred affiliate settlement. |
+| `figures/figure_sme_empirical_simulations.png` | PNG (300 DPI) | Four-panel empirical simulation figure: (A) Cash trajectories, (B) Insolvency surface, (C) Profit distributions, (D) Decision zones. |
+| `scripts/sme_unit_economics_simulation.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing all proofs, trajectories, and figures. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
 
 ---
 
@@ -56,12 +56,12 @@ Small and medium-sized enterprises (SMEs) in emerging digital economies face sev
 
 ### B. Re-running Simulation & Generating Figures
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 simulate_sme_cash_cycles.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/simulate_sme_cash_cycles.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 generate_notebook.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/generate_notebook.py
 ```
 
 ```bash

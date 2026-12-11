@@ -32,13 +32,13 @@ Digital performance marketing relies heavily on social proof and decentralized c
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `simulate_disclosure_pkm.py` | Python 3 | Simulation and vector figure generator script modeling WTP degradation, creator audience churn, and regulatory inspection. |
-| `disclosure_pkm_simulation_metrics.csv` | CSV | Empirical dataset tracking WTP trajectories, audience retention, and trust differentials across 20 rounds. |
-| `figure_tripartite_disclosure_architecture.png` | PNG (300 DPI) | Publication-grade vector diagram of the tripartite co-liability compliance architecture. |
-| `figure_pkm_decision_flow.png` | PNG (300 DPI) | Cognitive PKM decision flowchart contrasting undisclosed vs conspicuously disclosed referral links. |
-| `figure_trust_erosion_and_welfare.png` | PNG (300 DPI) | Two-panel evaluation figure: (A) WTP degradation in lemons market vs (B) Long-run creator audience retention curves. |
-| `consumer_protection_pkm_simulation.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing all proofs, decision flows, and figures. |
-| `generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
+| `scripts/simulate_disclosure_pkm.py` | Python 3 | Simulation and vector figure generator script modeling WTP degradation, creator audience churn, and regulatory inspection. |
+| `data/disclosure_pkm_simulation_metrics.csv` | CSV | Empirical dataset tracking WTP trajectories, audience retention, and trust differentials across 20 rounds. |
+| `figures/figure_tripartite_disclosure_architecture.png` | PNG (300 DPI) | Publication-grade vector diagram of the tripartite co-liability compliance architecture. |
+| `figures/figure_pkm_decision_flow.png` | PNG (300 DPI) | Cognitive PKM decision flowchart contrasting undisclosed vs conspicuously disclosed referral links. |
+| `figures/figure_trust_erosion_and_welfare.png` | PNG (300 DPI) | Two-panel evaluation figure: (A) WTP degradation in lemons market vs (B) Long-run creator audience retention curves. |
+| `scripts/consumer_protection_pkm_simulation.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing all proofs, decision flows, and figures. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
 
 ---
 
@@ -50,12 +50,12 @@ Digital performance marketing relies heavily on social proof and decentralized c
 
 ### B. Re-running Simulation & Generating Figures
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 simulate_disclosure_pkm.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/simulate_disclosure_pkm.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 generate_notebook.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/generate_notebook.py
 ```
 
 ```bash

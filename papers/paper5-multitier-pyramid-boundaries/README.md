@@ -39,12 +39,12 @@ This research package formalizes the legal *Koscot* doctrine and Nigerian FCCPA 
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `simulate_pyramid_boundaries.py` | Python 3 | Tree cascade simulation script modeling population growth, terminal loss ratios, and welfare transfers. |
-| `pyramid_solvency_cascade_metrics.csv` | CSV | Analytical dataset tracking participants, terminal counts, and loss ratios across $m \in \{2, 3, 5, 10\}$ and $D \in [1, 15]$. |
-| `figure_pyramid_vs_affiliate_tree.png` | PNG (300 DPI) | Architectural tree comparison: Lawful multi-tier affiliate structure vs unlawful pyramid scheme under Koscot/FCCPA standards. |
-| `figure_pyramid_loss_curves.png` | PNG (300 DPI) | Two-panel evaluation figure: Terminal loss proportion $\rho(D)$ (Panel A) and tier population/welfare distributions for $m=3, D=6$ (Panel B). |
-| `pyramid_scheme_boundaries_simulation.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing all proofs, cascade tables, and figures. |
-| `generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
+| `scripts/simulate_pyramid_boundaries.py` | Python 3 | Tree cascade simulation script modeling population growth, terminal loss ratios, and welfare transfers. |
+| `data/pyramid_solvency_cascade_metrics.csv` | CSV | Analytical dataset tracking participants, terminal counts, and loss ratios across $m \in \{2, 3, 5, 10\}$ and $D \in [1, 15]$. |
+| `figures/figure_pyramid_vs_affiliate_tree.png` | PNG (300 DPI) | Architectural tree comparison: Lawful multi-tier affiliate structure vs unlawful pyramid scheme under Koscot/FCCPA standards. |
+| `figures/figure_pyramid_loss_curves.png` | PNG (300 DPI) | Two-panel evaluation figure: Terminal loss proportion $\rho(D)$ (Panel A) and tier population/welfare distributions for $m=3, D=6$ (Panel B). |
+| `scripts/pyramid_scheme_boundaries_simulation.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing all proofs, cascade tables, and figures. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
 
 ---
 
@@ -56,12 +56,12 @@ This research package formalizes the legal *Koscot* doctrine and Nigerian FCCPA 
 
 ### B. Re-running Simulation & Generating Figures
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 simulate_pyramid_boundaries.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/simulate_pyramid_boundaries.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 generate_notebook.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/generate_notebook.py
 ```
 
 ```bash

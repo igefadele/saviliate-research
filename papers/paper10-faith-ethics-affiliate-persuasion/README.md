@@ -35,12 +35,12 @@ The expansion of creator-driven digital commerce into faith-based communities ha
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `generate_ethical_framework_metrics.py` | Python 3 | Script generating the ecclesiastical funding taxonomy and publication-grade vector figures. |
-| `ecclesiastical_funding_ethics_taxonomy.csv` | CSV | Empirical dataset tracking 5 ecclesiastical funding models across fiduciary, prophetic, and conflict scores. |
-| `figure_ecclesiastical_funding_spectrum.png` | PNG (300 DPI) | Vector spectrum illustrating revenue mechanisms from sacred tithes to digital simony. |
-| `figure_ministry_ethical_matrix.png` | PNG (300 DPI) | 4-quadrant decision matrix evaluating theological mission alignment vs commercial conflict. |
-| `faith_ethics_affiliate_persuasion_analysis.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing taxonomy tables, figures, and ethical frameworks. |
-| `generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
+| `scripts/generate_ethical_framework_metrics.py` | Python 3 | Script generating the ecclesiastical funding taxonomy and publication-grade vector figures. |
+| `data/ecclesiastical_funding_ethics_taxonomy.csv` | CSV | Empirical dataset tracking 5 ecclesiastical funding models across fiduciary, prophetic, and conflict scores. |
+| `figures/figure_ecclesiastical_funding_spectrum.png` | PNG (300 DPI) | Vector spectrum illustrating revenue mechanisms from sacred tithes to digital simony. |
+| `figures/figure_ministry_ethical_matrix.png` | PNG (300 DPI) | 4-quadrant decision matrix evaluating theological mission alignment vs commercial conflict. |
+| `scripts/faith_ethics_affiliate_persuasion_analysis.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing taxonomy tables, figures, and ethical frameworks. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
 
 ---
 
@@ -52,12 +52,12 @@ The expansion of creator-driven digital commerce into faith-based communities ha
 
 ### B. Re-running Simulation & Generating Figures
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 generate_ethical_framework_metrics.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/generate_ethical_framework_metrics.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 generate_notebook.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/generate_notebook.py
 ```
 
 ```bash

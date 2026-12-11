@@ -34,12 +34,12 @@ Scholarship on digital platform capitalism in the Global South conceptualizes gi
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `generate_labor_comparative_metrics.py` | Python 3 | Empirical taxonomy script generating comparative metrics and publication-grade vector figures. |
-| `platform_labor_taxonomy_metrics.csv` | CSV | Empirical dataset tracking 6 structural labor dimensions across spatial and asynchronous platforms. |
-| `figure_dispatch_vs_attribution_labor.png` | PNG (300 DPI) | Dual architectural diagram contrasting Algorithmic Dispatch vs Algorithmic Attribution governance loops. |
-| `figure_labor_risk_matrix.png` | PNG (300 DPI) | Multi-dimensional radar matrix evaluating capital debt, bodily hazards, input surveillance, gender access, autonomy, and precarity. |
-| `platform_labor_comparative_analysis.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing taxonomy tables, figures, and labor process analysis. |
-| `generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
+| `scripts/generate_labor_comparative_metrics.py` | Python 3 | Empirical taxonomy script generating comparative metrics and publication-grade vector figures. |
+| `data/platform_labor_taxonomy_metrics.csv` | CSV | Empirical dataset tracking 6 structural labor dimensions across spatial and asynchronous platforms. |
+| `figures/figure_dispatch_vs_attribution_labor.png` | PNG (300 DPI) | Dual architectural diagram contrasting Algorithmic Dispatch vs Algorithmic Attribution governance loops. |
+| `figures/figure_labor_risk_matrix.png` | PNG (300 DPI) | Multi-dimensional radar matrix evaluating capital debt, bodily hazards, input surveillance, gender access, autonomy, and precarity. |
+| `scripts/platform_labor_comparative_analysis.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing taxonomy tables, figures, and labor process analysis. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
 
 ---
 
@@ -51,12 +51,12 @@ Scholarship on digital platform capitalism in the Global South conceptualizes gi
 
 ### B. Re-running Simulation & Generating Figures
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 generate_labor_comparative_metrics.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/generate_labor_comparative_metrics.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 generate_notebook.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/generate_notebook.py
 ```
 
 ```bash

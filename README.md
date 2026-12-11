@@ -40,81 +40,81 @@ PUBLICATIONS/SAVILIATE/
 │   ├── paper1-synthetic-ad-fraud-benchmark/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper2-multitouch-attribution-ground-truth/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper3-commission-contracts/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper4-affiliate-microentrepreneurship-nigeria/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper5-multitier-pyramid-boundaries/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper6-fx-transaction-costs-african-payouts/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper7-affiliate-cac-sme-unit-economics/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper8-trust-disclosure-consumer-protection/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper9-platform-labor-beyond-rideshare/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper10-faith-ethics-affiliate-persuasion/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper11-church-governance-affiliate-models/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper12-data-protection-affiliate-tracking-ndpa-gdpr/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper13-threat-modeling-aml-payout-gateways/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 ├── .gitignore
 ├── CITATION.cff                       # Collective research suite citation
 └── README.md                          # Executive dashboard and paper index

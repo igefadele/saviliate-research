@@ -45,14 +45,14 @@ This research package establishes a calibrated counterfactual simulation testbed
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `simulate_multitouch_attribution.py` | Python 3 | Calibrated counterfactual customer journey generator and multi-model attribution benchmark suite. |
-| `multitouch_funnel_simulation_runs.csv` | CSV | Raw row-level simulation log containing 25,000 simulated consumer journeys, channel paths, and counterfactual potential outcomes. |
-| `attribution_model_summary_metrics.csv` | CSV | Summary evaluation table reporting MAAE, $P_{95}$ error, capital misallocation percentage, axiomatic efficiency, and causal correlation. |
-| `funnel_length_error_analysis.csv` | CSV | Attribution error disaggregated across journey lengths ($L \in [1, 8]$) for all five evaluated models. |
-| `attribution_error_distributions.png` | PNG (300 DPI) | 4-panel publication-grade evaluation figure: MAAE bar chart, budget misallocation comparison, error by funnel length, and causal correlation. |
-| `figure_attribution_conceptual_funnel.png` | PNG (300 DPI) | Publication-grade architecture diagram illustrating customer journey stages, structural lift parameters, and LTA vs Shapley credit allocation. |
-| `multitouch_attribution_simulation.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing data loading, model evaluations, and plots. |
-| `generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
+| `scripts/simulate_multitouch_attribution.py` | Python 3 | Calibrated counterfactual customer journey generator and multi-model attribution benchmark suite. |
+| `data/multitouch_funnel_simulation_runs.csv` | CSV | Raw row-level simulation log containing 25,000 simulated consumer journeys, channel paths, and counterfactual potential outcomes. |
+| `data/attribution_model_summary_metrics.csv` | CSV | Summary evaluation table reporting MAAE, $P_{95}$ error, capital misallocation percentage, axiomatic efficiency, and causal correlation. |
+| `data/funnel_length_error_analysis.csv` | CSV | Attribution error disaggregated across journey lengths ($L \in [1, 8]$) for all five evaluated models. |
+| `figures/attribution_error_distributions.png` | PNG (300 DPI) | 4-panel publication-grade evaluation figure: MAAE bar chart, budget misallocation comparison, error by funnel length, and causal correlation. |
+| `figures/figure_attribution_conceptual_funnel.png` | PNG (300 DPI) | Publication-grade architecture diagram illustrating customer journey stages, structural lift parameters, and LTA vs Shapley credit allocation. |
+| `scripts/multitouch_attribution_simulation.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing data loading, model evaluations, and plots. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
 
 ---
 
@@ -86,12 +86,12 @@ $$r_c = \frac{\Pi - \Pi_{\setminus c}}{\Pi}, \quad A_c^{\text{Markov}} = \frac{r
 ### B. Re-running the Multi-Touch Attribution Simulation
 Execute the simulation script to regenerate the 25,000-journey event log, summary metrics, and 300 DPI figures:
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 simulate_multitouch_attribution.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/simulate_multitouch_attribution.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 generate_notebook.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/generate_notebook.py
 ```
 
 ```bash

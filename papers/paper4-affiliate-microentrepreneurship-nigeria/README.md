@@ -32,11 +32,11 @@ This study provides a literature and policy synthesis examining affiliate market
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `simulate_microenterprise_survival.py` | Python 3 | Simulation script modeling data tariff burden and 12-month survival curves across African economies. |
-| `microenterprise_survival_metrics.csv` | CSV | Empirical dataset tracking data costs, minimum wage ratios, and simulated survival probabilities across 6 African markets. |
-| `figure_affiliate_microenterprise_pipeline.png` | PNG (300 DPI) | Publication-grade architecture diagram showing platform attribution, agent human capital, distribution channels, and clearing gates (replaces raw ASCII art). |
-| `figure_data_tariffs_vs_survival.png` | PNG (300 DPI) | Two-panel evaluation figure: 10GB data basket as % of minimum wage (Panel A) and 12-month survival curves (Panel B). |
-| `figure_identity_verification_funnel.png` | PNG (300 DPI) | Financial inclusion and identity verification funnel in Nigeria highlighting the 90% cross-border USD gatekeeping cliff. |
+| `scripts/simulate_microenterprise_survival.py` | Python 3 | Simulation script modeling data tariff burden and 12-month survival curves across African economies. |
+| `data/microenterprise_survival_metrics.csv` | CSV | Empirical dataset tracking data costs, minimum wage ratios, and simulated survival probabilities across 6 African markets. |
+| `figures/figure_affiliate_microenterprise_pipeline.png` | PNG (300 DPI) | Publication-grade architecture diagram showing platform attribution, agent human capital, distribution channels, and clearing gates (replaces raw ASCII art). |
+| `figures/figure_data_tariffs_vs_survival.png` | PNG (300 DPI) | Two-panel evaluation figure: 10GB data basket as % of minimum wage (Panel A) and 12-month survival curves (Panel B). |
+| `figures/figure_identity_verification_funnel.png` | PNG (300 DPI) | Financial inclusion and identity verification funnel in Nigeria highlighting the 90% cross-border USD gatekeeping cliff. |
 
 ---
 
@@ -48,7 +48,7 @@ This study provides a literature and policy synthesis examining affiliate market
 
 ### B. Re-running Simulation & Generating Figures
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 simulate_microenterprise_survival.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/simulate_microenterprise_survival.py
 ```
 
 ```bash

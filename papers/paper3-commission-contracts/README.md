@@ -37,13 +37,13 @@ This research package formalizes the vendor's contract design problem within a p
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `simulate_commission_contracts.py` | Python 3 | Executable comparative statics simulator and figure generator. |
-| `commission_contract_simulation_metrics.csv` | CSV | Analytical evaluation grid across 200 detection recall levels ($d \in [0.0, 0.98]$). |
-| `figure_contract_information_flow.png` | PNG (300 DPI) | Publication-grade architecture diagram showing timing of moves, information asymmetry, and verification signal flow. |
-| `figure_contract_comparative_statics.png` | PNG (300 DPI) | 3-panel comparative statics: (A) Optimal parameters ($r^*, e^*, f^*$), (B) Becker deterrence boundary, (C) Marginal value of detection. |
-| `figure_tiered_vs_flat_profits.png` | PNG (300 DPI) | Vendor profit comparison between unconstrained flat contracts and optimized two-tier quota-bonus schedules. |
-| `commission_contracts_simulation.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing all comparative statics and figures. |
-| `generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
+| `scripts/simulate_commission_contracts.py` | Python 3 | Executable comparative statics simulator and figure generator. |
+| `data/commission_contract_simulation_metrics.csv` | CSV | Analytical evaluation grid across 200 detection recall levels ($d \in [0.0, 0.98]$). |
+| `figures/figure_contract_information_flow.png` | PNG (300 DPI) | Publication-grade architecture diagram showing timing of moves, information asymmetry, and verification signal flow. |
+| `figures/figure_contract_comparative_statics.png` | PNG (300 DPI) | 3-panel comparative statics: (A) Optimal parameters ($r^*, e^*, f^*$), (B) Becker deterrence boundary, (C) Marginal value of detection. |
+| `figures/figure_tiered_vs_flat_profits.png` | PNG (300 DPI) | Vendor profit comparison between unconstrained flat contracts and optimized two-tier quota-bonus schedules. |
+| `scripts/commission_contracts_simulation.ipynb` | Jupyter Notebook | Interactive computational notebook reproducing all comparative statics and figures. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script generating the reproducible Jupyter notebook. |
 
 ---
 
@@ -55,12 +55,12 @@ This research package formalizes the vendor's contract design problem within a p
 
 ### B. Re-running Comparative Statics & Figures
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 simulate_commission_contracts.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/simulate_commission_contracts.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 generate_notebook.py
+/Users/MrFIA/opt/anaconda3/bin/python3 scripts/generate_notebook.py
 ```
 
 ```bash

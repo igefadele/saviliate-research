@@ -33,7 +33,7 @@ SAVILIATE/paper12-data-protection-affiliate-tracking-ndpa-gdpr/
 
 ## Empirical Benchmarks & Numerical Invariants
 
-All numerical figures reported in the manuscript are strictly grounded in physical benchmark executions (`privacy_hashing_benchmark_metrics.csv`):
+All numerical figures reported in the manuscript are strictly grounded in physical benchmark executions (`data/privacy_hashing_benchmark_metrics.csv`):
 
 | Evaluation Metric | Physical Value | Statutory / Engineering Guarantee |
 | :---------------- | :------------- | :-------------------------------- |
@@ -54,10 +54,10 @@ To reproduce the benchmark simulations, regenerate vector figures, and compile t
 
 ```bash
 # 1. Run empirical verification and benchmark engine
-python3 verify_s2s_privacy_hashing.py
+python3 scripts/verify_s2s_privacy_hashing.py
 
 # 2. Generate interactive Jupyter notebook
-python3 generate_notebook.py
+python3 scripts/generate_notebook.py
 
 # 3. Compile Word document via Pandoc
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |

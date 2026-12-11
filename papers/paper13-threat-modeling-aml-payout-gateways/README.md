@@ -34,7 +34,7 @@ SAVILIATE/paper13-threat-modeling-aml-payout-gateways/
 
 ## Empirical Benchmarks & Numerical Invariants
 
-All numerical figures reported in the manuscript are strictly grounded in physical benchmark executions (`payout_security_ledger_metrics.csv`):
+All numerical figures reported in the manuscript are strictly grounded in physical benchmark executions (`data/payout_security_ledger_metrics.csv`):
 
 | Evaluation Metric | Physical Value | Security / Audit Invariant |
 | :---------------- | :------------- | :------------------------- |
@@ -61,10 +61,10 @@ To reproduce the benchmark simulations, regenerate vector figures, and compile t
 
 ```bash
 # 1. Run empirical verification and benchmark engine
-python3 verify_payout_ledger_hmac.py
+python3 scripts/verify_payout_ledger_hmac.py
 
 # 2. Generate interactive Jupyter notebook
-python3 generate_notebook.py
+python3 scripts/generate_notebook.py
 
 # 3. Compile Word document via Pandoc
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
