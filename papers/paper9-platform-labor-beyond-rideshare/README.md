@@ -3,7 +3,7 @@
 ## A Comparative Conceptual Framework of Affiliate Marketing versus On-Demand Gig Work in Emerging Economies
 
 **Author:** Ige Amos Fadele  
-**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
+**ORCID:** [https://orcid.org/0009-0008-1730-2124](https://orcid.org/0009-0008-1730-2124)  
 **Academic Series:** SAVILIATE Research Portfolio (SAV-P9)  
 **Focus Domain:** Sociology of Work, Labor Process Theory, Platform Capitalism, Industrial Relations  
 **Target Repository:** Dedicated research package for submission, verification, and empirical reproduction.  

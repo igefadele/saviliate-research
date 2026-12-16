@@ -1,7 +1,7 @@
 # Trust, Agency, and Disclosure: A Systematic Literature Synthesis of Affiliate Consumer Protection in Emerging Digital Markets
 
 **Author:** Ige Amos Fadele  
-**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
+**ORCID:** [https://orcid.org/0009-0008-1730-2124](https://orcid.org/0009-0008-1730-2124)  
 **Academic Series:** SAVILIATE Research Portfolio (SAV-P8)  
 **Focus Domain:** Consumer Protection Law, Behavioral Economics, Information Asymmetry, Social Commerce  
 **Target Repository:** Dedicated research package for submission, verification, and empirical reproduction.  
