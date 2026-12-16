@@ -81,23 +81,16 @@ $$r_c = \frac{\Pi - \Pi_{\setminus c}}{\Pi}, \quad A_c^{\text{Markov}} = \frac{r
 
 ### A. Environment Requirements
 - Python 3.9+ with `numpy`, `pandas`, `scipy`, `matplotlib`, and `nbformat`.
-- Pandoc 3.0+ with `citeproc` for document compilation.
 
 ### B. Re-running the Multi-Touch Attribution Simulation
 Execute the simulation script to regenerate the 25,000-journey event log, summary metrics, and 300 DPI figures:
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 scripts/simulate_multitouch_attribution.py
+python3 scripts/simulate_multitouch_attribution.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 scripts/generate_notebook.py
-```
-
-```bash
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-  --citeproc \
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
+python3 scripts/generate_notebook.py
 ```
 
 ---

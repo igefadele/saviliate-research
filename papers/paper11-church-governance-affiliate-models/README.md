@@ -43,22 +43,15 @@ Christian digital creators and media ministries increasingly deploy performance 
 
 ### A. Environment Requirements
 - Python 3.9+ with `numpy`, `pandas`, `matplotlib`, and `nbformat`.
-- Pandoc 3.0+ with `citeproc` for document compilation.
 
 ### B. Re-running Simulation & Generating Figures
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 scripts/generate_governance_model_metrics.py
+python3 scripts/generate_governance_model_metrics.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 scripts/generate_notebook.py
-```
-
-```bash
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-  --citeproc \
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
+python3 scripts/generate_notebook.py
 ```
 
 ---

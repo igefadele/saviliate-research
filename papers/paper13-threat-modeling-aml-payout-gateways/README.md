@@ -19,7 +19,6 @@ This research package presents an end-to-end security threat model and regulator
 ```
 SAVILIATE/paper13-threat-modeling-aml-payout-gateways/
 ├── README.md                                                 # Package documentation & reproduction guide
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 ├── verify_payout_ledger_hmac.py                              # Core empirical verification & benchmark script
 ├── generate_notebook.py                                      # Automated Jupyter notebook generator
 ├── payout_security_threat_model_verification.ipynb           # Interactive evaluation & visualization notebook
@@ -27,14 +26,13 @@ SAVILIATE/paper13-threat-modeling-aml-payout-gateways/
 ├── figure_payout_gateway_architecture.png                    # 300 DPI vector 4-tier system architecture diagram
 ├── figure_stride_attack_tree.png                             # 300 DPI vector STRIDE threat taxonomy diagram
 ├── figure_double_entry_ledger_state_machine.png              # 300 DPI vector ledger & escrow state machine
-└── paper13-threat-modeling-aml-payout-gateways-manuscript_audit_report.md # Forensic plagiarism & anti-AI audit report
 ```
 
 ---
 
 ## Empirical Benchmarks & Numerical Invariants
 
-All numerical figures reported in the manuscript are strictly grounded in physical benchmark executions (`data/payout_security_ledger_metrics.csv`):
+All numerical figures reported in the paper are strictly grounded in physical benchmark executions (`data/payout_security_ledger_metrics.csv`):
 
 | Evaluation Metric | Physical Value | Security / Audit Invariant |
 | :---------------- | :------------- | :------------------------- |
@@ -57,7 +55,7 @@ All numerical figures reported in the manuscript are strictly grounded in physic
 
 ## Reproduction Instructions
 
-To reproduce the benchmark simulations, regenerate vector figures, and compile the Word document:
+To reproduce the benchmark simulations, regenerate vector figures:
 
 ```bash
 # 1. Run empirical verification and benchmark engine
@@ -66,14 +64,6 @@ python3 scripts/verify_payout_ledger_hmac.py
 # 2. Generate interactive Jupyter notebook
 python3 scripts/generate_notebook.py
 
-# 3. Compile Word document via Pandoc
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-  --citeproc \
-
-# 4. Execute forensic auditor
-python3 /Users/MrFIA/Documents/WORKSPACE/COMMANDS/WRITING/tools/manuscript_auditor.py \
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-  --offline
 ```
 
 ---

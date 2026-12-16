@@ -52,22 +52,15 @@ Small and medium-sized enterprises (SMEs) in emerging digital economies face sev
 
 ### A. Environment Requirements
 - Python 3.9+ with `numpy`, `scipy`, `pandas`, `matplotlib`, and `nbformat`.
-- Pandoc 3.0+ with `citeproc` for document compilation.
 
 ### B. Re-running Simulation & Generating Figures
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 scripts/simulate_sme_cash_cycles.py
+python3 scripts/simulate_sme_cash_cycles.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 scripts/generate_notebook.py
-```
-
-```bash
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-  --citeproc \
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
+python3 scripts/generate_notebook.py
 ```
 
 ---

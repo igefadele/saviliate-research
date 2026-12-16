@@ -51,22 +51,15 @@ This research package formalizes the vendor's contract design problem within a p
 
 ### A. Environment Requirements
 - Python 3.9+ with `numpy`, `pandas`, `matplotlib`, and `nbformat`.
-- Pandoc 3.0+ with `citeproc` for document compilation.
 
 ### B. Re-running Comparative Statics & Figures
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 scripts/simulate_commission_contracts.py
+python3 scripts/simulate_commission_contracts.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-/Users/MrFIA/opt/anaconda3/bin/python3 scripts/generate_notebook.py
-```
-
-```bash
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-  --citeproc \
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
+python3 scripts/generate_notebook.py
 ```
 
 ---
