@@ -3,7 +3,7 @@
 ## A Theological and Moral Inquiry
 
 **Author:** Ige Amos Fadele  
-**ORCID:** [https://orcid.org/0009-0008-1730-2124](https://orcid.org/0009-0008-1730-2124)  
+**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
 **Academic Series:** SAVILIATE Research Portfolio (SAV-P10)  
 **Focus Domain:** Theological Ethics, Ecclesiology, Moral Philosophy, Digital Religion  
 **Target Repository:** Dedicated research package for submission, verification, and empirical reproduction.  
