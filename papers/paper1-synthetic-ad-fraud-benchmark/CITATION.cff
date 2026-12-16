@@ -4,7 +4,7 @@ title: "Replication Package: Synthetic Ad-Fraud Benchmark and Multi-Vector Attac
 type: dataset
 authors:
   - family-names: "Fadele"
-    given-names: "Ige"
+    given-names: "Ige Amos"
     orcid: "https://orcid.org/0009-0005-7288-5188"
     affiliation: "Saviliate / Independent"
 repository-code: "https://github.com/igefadele/saviliate-research/tree/main/papers/paper1-synthetic-ad-fraud-benchmark"
@@ -21,7 +21,7 @@ preferred-citation:
   title: "Synthetic Ad-Fraud Benchmark and Multi-Vector Attack Taxonomy — A Synthetic Benchmark and Taxonomy for Affiliate Fraud Detection: Evaluating Classifiers Under the Zero-Ground-Truth Paradox"
   authors:
     - family-names: "Fadele"
-      given-names: "Ige"
+      given-names: "Ige Amos"
       orcid: "https://orcid.org/0009-0005-7288-5188"
       affiliation: "Saviliate / Independent"
   year: 2026

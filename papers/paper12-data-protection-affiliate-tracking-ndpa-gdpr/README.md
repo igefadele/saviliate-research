@@ -1,6 +1,7 @@
 # Paper 12: Data Protection and Tracking in Affiliate Ad-Tech: Reconciling Cookie Deprecation, the Nigeria Data Protection Act (NDPA 2023), and the GDPR
 
-**Author:** Ige Fadele  
+**Author:** Ige Amos Fadele  
+**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
 **Date:** October 2026  
 
 ---

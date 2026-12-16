@@ -4,7 +4,7 @@ title: "Replication Package: Paper 12: Data Protection and Tracking in Affiliate
 type: dataset
 authors:
   - family-names: "Fadele"
-    given-names: "Ige"
+    given-names: "Ige Amos"
     orcid: "https://orcid.org/0009-0005-7288-5188"
     affiliation: "Saviliate / Independent"
 repository-code: "https://github.com/igefadele/saviliate-research/tree/main/papers/paper12-data-protection-affiliate-tracking-ndpa-gdpr"
@@ -21,7 +21,7 @@ preferred-citation:
   title: "Paper 12: Data Protection and Tracking in Affiliate Ad-Tech: Reconciling Cookie Deprecation, the Nigeria Data Protection Act (NDPA 2023), and the GDPR — Abstract Overview"
   authors:
     - family-names: "Fadele"
-      given-names: "Ige"
+      given-names: "Ige Amos"
       orcid: "https://orcid.org/0009-0005-7288-5188"
       affiliation: "Saviliate / Independent"
   year: 2026

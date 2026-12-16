@@ -2,7 +2,8 @@
 
 ## A Synthetic Benchmark and Taxonomy for Affiliate Fraud Detection: Evaluating Classifiers Under the Zero-Ground-Truth Paradox
 
-**Author:** Ige Fadele  
+**Author:** Ige Amos Fadele  
+**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
 **Academic Series:** SAVILIATE Research Portfolio (SAV-P1)  
 **Focus Domain:** Applied Machine Learning, Cybersecurity & Ad-Tech Fraud  
 **Target Repository:** Dedicated research package for submission, verification, and empirical reproduction.  
@@ -87,7 +88,7 @@ python3 scripts/generate_notebook.py
 ```bibtex
 @article{fadele2026synthetic,
   title={A Synthetic Benchmark and Taxonomy for Affiliate Fraud Detection: Evaluating Classifiers Under the Zero-Ground-Truth Paradox},
-  author={Fadele, Ige},
+  author={Fadele, Ige Amos},
   journal={Saviliate Research Portfolio},
   volume={Working Paper SAV-P1},
   pages={1--24},

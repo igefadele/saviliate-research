@@ -3,7 +3,7 @@
 This repository houses the public replication packages, empirical datasets, and simulation code for papers in the **SAVILIATE** research series.
 
 > **Project Scope:** Attribution Modeling, Fraud Prevention & Digital Economics  
-> **Lead Researcher:** Ige Fadele (Saviliate / Independent)  
+> **Lead Researcher:** Ige Amos Fadele (Saviliate / Independent)  
 > **ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
 
 ---
@@ -149,7 +149,7 @@ Each paper subfolder is archived on Zenodo with a **permanent Zenodo Concept DOI
 ```bibtex
 @misc{fadele2026_saviliate_suite,
   title={Ad-Fraud Detection, Attribution Modeling & Affiliate Economics Suite},
-  author={Ige Fadele},
+  author={Fadele, Ige Amos},
   year={2026},
   howpublished={\url{https://github.com/igefadele/saviliate-research}}
 }

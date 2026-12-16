@@ -2,7 +2,8 @@
 
 ## Resolving Heuristic Misallocation via Cooperative Game Theory and Markov Removal Effects
 
-**Author:** Ige Fadele  
+**Author:** Ige Amos Fadele  
+**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
 **Academic Series:** SAVILIATE Research Portfolio (SAV-P2)  
 **Focus Domain:** Applied Quantitative Marketing, Causal Machine Learning & Cooperative Game Theory  
 **Target Repository:** Dedicated research package for submission, verification, and empirical reproduction.  
@@ -100,7 +101,7 @@ python3 scripts/generate_notebook.py
 ```bibtex
 @article{fadele2026counterfactual,
   title={Counterfactual Multi-Touch Attribution in Affiliate Marketing: Resolving Heuristic Misallocation via Cooperative Game Theory and Markov Removal Effects},
-  author={Fadele, Ige},
+  author={Fadele, Ige Amos},
   journal={Working Paper Series in Quantitative Marketing and Machine Learning (SAVILIATE SAV-P2)},
   year={2026},
   pages={1--22}

@@ -4,7 +4,7 @@ title: "Replication Package: Paper 13: Security Threat Modeling and AML/KYC Comp
 type: dataset
 authors:
   - family-names: "Fadele"
-    given-names: "Ige"
+    given-names: "Ige Amos"
     orcid: "https://orcid.org/0009-0005-7288-5188"
     affiliation: "Saviliate / Independent"
 repository-code: "https://github.com/igefadele/saviliate-research/tree/main/papers/paper13-threat-modeling-aml-payout-gateways"
@@ -21,7 +21,7 @@ preferred-citation:
   title: "Paper 13: Security Threat Modeling and AML/KYC Compliance for Automated Affiliate Payout Gateways — Abstract Overview"
   authors:
     - family-names: "Fadele"
-      given-names: "Ige"
+      given-names: "Ige Amos"
       orcid: "https://orcid.org/0009-0005-7288-5188"
       affiliation: "Saviliate / Independent"
   year: 2026

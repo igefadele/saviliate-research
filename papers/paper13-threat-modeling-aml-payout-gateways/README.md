@@ -1,6 +1,7 @@
 # Paper 13: Security Threat Modeling and AML/KYC Compliance for Automated Affiliate Payout Gateways
 
-**Author:** Ige Fadele  
+**Author:** Ige Amos Fadele  
+**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
 **Date:** October 2026  
 
 ---
