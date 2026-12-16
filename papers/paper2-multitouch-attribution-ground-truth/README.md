@@ -11,7 +11,7 @@
 
 ## 1. Executive Summary & Research Insights
 
-Heuristic attribution mechanisms—predominantly **Last-Touch Attribution (LTA)**—govern billions of dollars in programmatic digital marketing and affiliate commissions. Under LTA, the terminal tracking interaction immediately preceding checkout captures 100% of conversion credit. While computationally simple, LTA systematically distorts resource allocation: it subsidizes late-stage arbitrageurs (coupon browser extensions, cash-back portals, and navigational brand bidding bots) while penalizing early-stage creators who generate primary demand (social media campaigns, educational video reviews, and editorial content).
+Heuristic attribution mechanisms, predominantly **Last-Touch Attribution (LTA)**, govern billions of dollars in programmatic digital marketing and affiliate commissions. Under LTA, the terminal tracking interaction immediately preceding checkout captures 100% of conversion credit. While computationally simple, LTA systematically distorts resource allocation: it subsidizes late-stage arbitrageurs (coupon browser extensions, cash-back portals, and navigational brand bidding bots) while penalizing early-stage creators who generate primary demand (social media campaigns, educational video reviews, and editorial content).
 
 Evaluating alternative multi-touch attribution (MTA) architectures is historically impeded by the **fundamental problem of causal inference**: in production clickstream data, unconfounded counterfactual potential outcomes are unobservable at the individual customer journey level.
 

@@ -7,8 +7,8 @@ authors:
     given-names: "Ige"
     orcid: "https://orcid.org/0009-0005-7288-5188"
     affiliation: "Saviliate / Independent"
-repository-code: "https://github.com/igefadele/saviliate"
-url: "https://github.com/igefadele/saviliate"
+repository-code: "https://github.com/igefadele/saviliate-research"
+url: "https://github.com/igefadele/saviliate-research"
 license: "MIT"
 date-released: "2026-11-16"
 keywords:
@@ -26,7 +26,7 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "Saviliate / Independent"
     year: 2026
-    url: "https://github.com/igefadele/saviliate/tree/main/papers/paper1-synthetic-ad-fraud-benchmark"
+    url: "https://github.com/igefadele/saviliate-research/tree/main/papers/paper1-synthetic-ad-fraud-benchmark"
     scope: "Cite this reference when utilizing assets in the /papers/paper1-synthetic-ad-fraud-benchmark directory."
 
   - type: article
@@ -37,7 +37,7 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "Saviliate / Independent"
     year: 2026
-    url: "https://github.com/igefadele/saviliate/tree/main/papers/paper2-multitouch-attribution-ground-truth"
+    url: "https://github.com/igefadele/saviliate-research/tree/main/papers/paper2-multitouch-attribution-ground-truth"
     scope: "Cite this reference when utilizing assets in the /papers/paper2-multitouch-attribution-ground-truth directory."
 
   - type: article
@@ -48,7 +48,7 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "Saviliate / Independent"
     year: 2026
-    url: "https://github.com/igefadele/saviliate/tree/main/papers/paper3-commission-contracts"
+    url: "https://github.com/igefadele/saviliate-research/tree/main/papers/paper3-commission-contracts"
     scope: "Cite this reference when utilizing assets in the /papers/paper3-commission-contracts directory."
 
   - type: article
@@ -59,7 +59,7 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "Saviliate / Independent"
     year: 2026
-    url: "https://github.com/igefadele/saviliate/tree/main/papers/paper4-affiliate-microentrepreneurship-nigeria"
+    url: "https://github.com/igefadele/saviliate-research/tree/main/papers/paper4-affiliate-microentrepreneurship-nigeria"
     scope: "Cite this reference when utilizing assets in the /papers/paper4-affiliate-microentrepreneurship-nigeria directory."
 
   - type: article
@@ -70,7 +70,7 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "Saviliate / Independent"
     year: 2026
-    url: "https://github.com/igefadele/saviliate/tree/main/papers/paper5-multitier-pyramid-boundaries"
+    url: "https://github.com/igefadele/saviliate-research/tree/main/papers/paper5-multitier-pyramid-boundaries"
     scope: "Cite this reference when utilizing assets in the /papers/paper5-multitier-pyramid-boundaries directory."
 
   - type: article
@@ -81,7 +81,7 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "Saviliate / Independent"
     year: 2026
-    url: "https://github.com/igefadele/saviliate/tree/main/papers/paper6-fx-transaction-costs-african-payouts"
+    url: "https://github.com/igefadele/saviliate-research/tree/main/papers/paper6-fx-transaction-costs-african-payouts"
     scope: "Cite this reference when utilizing assets in the /papers/paper6-fx-transaction-costs-african-payouts directory."
 
   - type: article
@@ -92,7 +92,7 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "Saviliate / Independent"
     year: 2026
-    url: "https://github.com/igefadele/saviliate/tree/main/papers/paper7-affiliate-cac-sme-unit-economics"
+    url: "https://github.com/igefadele/saviliate-research/tree/main/papers/paper7-affiliate-cac-sme-unit-economics"
     scope: "Cite this reference when utilizing assets in the /papers/paper7-affiliate-cac-sme-unit-economics directory."
 
   - type: article
@@ -103,7 +103,7 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "Saviliate / Independent"
     year: 2026
-    url: "https://github.com/igefadele/saviliate/tree/main/papers/paper8-trust-disclosure-consumer-protection"
+    url: "https://github.com/igefadele/saviliate-research/tree/main/papers/paper8-trust-disclosure-consumer-protection"
     scope: "Cite this reference when utilizing assets in the /papers/paper8-trust-disclosure-consumer-protection directory."
 
   - type: article
@@ -114,7 +114,7 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "Saviliate / Independent"
     year: 2026
-    url: "https://github.com/igefadele/saviliate/tree/main/papers/paper9-platform-labor-beyond-rideshare"
+    url: "https://github.com/igefadele/saviliate-research/tree/main/papers/paper9-platform-labor-beyond-rideshare"
     scope: "Cite this reference when utilizing assets in the /papers/paper9-platform-labor-beyond-rideshare directory."
 
   - type: article
@@ -125,7 +125,7 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "Saviliate / Independent"
     year: 2026
-    url: "https://github.com/igefadele/saviliate/tree/main/papers/paper10-faith-ethics-affiliate-persuasion"
+    url: "https://github.com/igefadele/saviliate-research/tree/main/papers/paper10-faith-ethics-affiliate-persuasion"
     scope: "Cite this reference when utilizing assets in the /papers/paper10-faith-ethics-affiliate-persuasion directory."
 
   - type: article
@@ -136,7 +136,7 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "Saviliate / Independent"
     year: 2026
-    url: "https://github.com/igefadele/saviliate/tree/main/papers/paper11-church-governance-affiliate-models"
+    url: "https://github.com/igefadele/saviliate-research/tree/main/papers/paper11-church-governance-affiliate-models"
     scope: "Cite this reference when utilizing assets in the /papers/paper11-church-governance-affiliate-models directory."
 
   - type: article
@@ -147,7 +147,7 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "Saviliate / Independent"
     year: 2026
-    url: "https://github.com/igefadele/saviliate/tree/main/papers/paper12-data-protection-affiliate-tracking-ndpa-gdpr"
+    url: "https://github.com/igefadele/saviliate-research/tree/main/papers/paper12-data-protection-affiliate-tracking-ndpa-gdpr"
     scope: "Cite this reference when utilizing assets in the /papers/paper12-data-protection-affiliate-tracking-ndpa-gdpr directory."
 
   - type: article
@@ -158,6 +158,6 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "Saviliate / Independent"
     year: 2026
-    url: "https://github.com/igefadele/saviliate/tree/main/papers/paper13-threat-modeling-aml-payout-gateways"
+    url: "https://github.com/igefadele/saviliate-research/tree/main/papers/paper13-threat-modeling-aml-payout-gateways"
     scope: "Cite this reference when utilizing assets in the /papers/paper13-threat-modeling-aml-payout-gateways directory."
 

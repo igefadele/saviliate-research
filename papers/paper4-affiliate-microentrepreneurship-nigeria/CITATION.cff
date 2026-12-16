@@ -7,8 +7,8 @@ authors:
     given-names: "Ige"
     orcid: "https://orcid.org/0009-0005-7288-5188"
     affiliation: "Saviliate / Independent"
-repository-code: "https://github.com/igefadele/saviliate/tree/main/papers/paper4-affiliate-microentrepreneurship-nigeria"
-url: "https://github.com/igefadele/saviliate"
+repository-code: "https://github.com/igefadele/saviliate-research/tree/main/papers/paper4-affiliate-microentrepreneurship-nigeria"
+url: "https://github.com/igefadele/saviliate-research"
 license: "MIT"
 keywords:
   - "replication package"
