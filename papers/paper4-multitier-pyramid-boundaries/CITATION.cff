@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: Multi-Tier Commission Structures vs. Pyramid-Scheme Boundaries: An Economic Mechanism Design and Regulatory Analysis"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige Amos"
+    orcid: "https://orcid.org/0009-0008-1730-2124"
+    affiliation: "Savadub Institute / Independent"
+repository-code: "https://github.com/igefadele/economics-research/tree/main/papers/paper4-multitier-pyramid-boundaries"
+url: "https://github.com/igefadele/economics-research"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "economics"
+  - "multitier-pyramid-boundaries"
+
+preferred-citation:
+  type: article
+  title: "Multi-Tier Commission Structures vs. Pyramid-Scheme Boundaries: An Economic Mechanism Design and Regulatory Analysis"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige Amos"
+      orcid: "https://orcid.org/0009-0008-1730-2124"
+      affiliation: "Savadub Institute / Independent"
+  year: 2026

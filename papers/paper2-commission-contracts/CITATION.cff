@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: Optimal Commission Contracts Under Hidden Fraud: A Principal-Agent Analysis of Affiliate Programs"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige Amos"
+    orcid: "https://orcid.org/0009-0008-1730-2124"
+    affiliation: "Savadub Institute / Independent"
+repository-code: "https://github.com/igefadele/economics-research/tree/main/papers/paper2-commission-contracts"
+url: "https://github.com/igefadele/economics-research"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "economics"
+  - "commission-contracts"
+
+preferred-citation:
+  type: article
+  title: "Optimal Commission Contracts Under Hidden Fraud: A Principal-Agent Analysis of Affiliate Programs"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige Amos"
+      orcid: "https://orcid.org/0009-0008-1730-2124"
+      affiliation: "Savadub Institute / Independent"
+  year: 2026

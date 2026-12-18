@@ -1,9 +1,9 @@
-# Ad-Fraud Detection, Attribution Modeling & Affiliate Economics Suite
+# Digital Platforms Economics and Financial Inclusion in Emerging Markets
 
-This repository houses the public replication packages, empirical datasets, and simulation code for papers in the **SAVILIATE** research series.
+This repository houses the public replication packages, empirical datasets, and simulation code for published and submitted papers in this research theme.
 
-> **Project Scope:** Attribution Modeling, Fraud Prevention & Digital Economics  
-> **Lead Researcher:** Ige Amos Fadele (Saviliate / Independent)  
+> **Theme Scope:** Platform Incentives, Money Flows, and Financial Inclusion in Emerging Markets  
+> **Lead Researcher:** Ige Amos Fadele  
 > **ORCID:** [https://orcid.org/0009-0008-1730-2124](https://orcid.org/0009-0008-1730-2124)  
 
 ---
@@ -12,19 +12,16 @@ This repository houses the public replication packages, empirical datasets, and 
 
 | Paper / Topic Slug | Paper Title | Replication Package | DOI / Zenodo |
 |---|---|:---:|:---:|
-| **`paper1-synthetic-ad-fraud-benchmark`** | *Synthetic Ad-Fraud Benchmark and Multi-Vector Attack Taxonomy: A Synthetic Benchmark and Taxonomy for Affiliate Fraud Detection: Evaluating Classifiers Under the Zero-Ground-Truth Paradox* | [`./papers/paper1-synthetic-ad-fraud-benchmark`](./papers/paper1-synthetic-ad-fraud-benchmark) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper2-multitouch-attribution-ground-truth`** | *Counterfactual Multi-Touch Attribution in Affiliate Marketing: Resolving Heuristic Misallocation via Cooperative Game Theory and Markov Removal Effects* | [`./papers/paper2-multitouch-attribution-ground-truth`](./papers/paper2-multitouch-attribution-ground-truth) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper3-commission-contracts`** | *Optimal Commission Contracts Under Hidden Fraud: A Principal-Agent Analysis of Affiliate Programs* | [`./papers/paper3-commission-contracts`](./papers/paper3-commission-contracts) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper4-affiliate-microentrepreneurship-nigeria`** | *Affiliate Marketing as Digital Youth Micro-Entrepreneurship in Nigeria: Structural Drivers, Frictions, and Policy Imperatives* | [`./papers/paper4-affiliate-microentrepreneurship-nigeria`](./papers/paper4-affiliate-microentrepreneurship-nigeria) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper5-multitier-pyramid-boundaries`** | *Multi-Tier Commission Structures vs. Pyramid-Scheme Boundaries: An Economic Mechanism Design and Regulatory Analysis* | [`./papers/paper5-multitier-pyramid-boundaries`](./papers/paper5-multitier-pyramid-boundaries) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper6-fx-transaction-costs-african-payouts`** | *Transaction Costs and Cross-Border Payout Friction in Sub-Saharan Digital Labor: Macroeconomic Indicators of FX Spreads, Mobile Money, and Stablecoin Settlement* | [`./papers/paper6-fx-transaction-costs-african-payouts`](./papers/paper6-fx-transaction-costs-african-payouts) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper7-affiliate-cac-sme-unit-economics`** | *Affiliate Marketing and Customer Acquisition Cost (CAC): A Conceptual Unit-Economics Framework for Capital-Constrained SMEs* | [`./papers/paper7-affiliate-cac-sme-unit-economics`](./papers/paper7-affiliate-cac-sme-unit-economics) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper8-trust-disclosure-consumer-protection`** | *Trust, Agency, and Disclosure: A Systematic Literature Synthesis of Affiliate Consumer Protection in Emerging Digital Markets* | [`./papers/paper8-trust-disclosure-consumer-protection`](./papers/paper8-trust-disclosure-consumer-protection) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper9-platform-labor-beyond-rideshare`** | *Digital Platform Labor Beyond Rideshare: A Comparative Conceptual Framework of Affiliate Marketing versus On-Demand Gig Work in Emerging Economies* | [`./papers/paper9-platform-labor-beyond-rideshare`](./papers/paper9-platform-labor-beyond-rideshare) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper10-faith-ethics-affiliate-persuasion`** | *The Ethics of Persuasion and Commission-Driven Promotion in Faith-Based and Non-Profit Ecosystems: A Theological and Moral Inquiry* | [`./papers/paper10-faith-ethics-affiliate-persuasion`](./papers/paper10-faith-ethics-affiliate-persuasion) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper11-church-governance-affiliate-models`** | *Affiliate Models for Faith-Based Digital Creators: An Ecclesiastical Governance Framework for Financial Integrity and Transparency* | [`./papers/paper11-church-governance-affiliate-models`](./papers/paper11-church-governance-affiliate-models) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper12-data-protection-affiliate-tracking-ndpa-gdpr`** | *Data Protection and Tracking in Affiliate Ad-Tech: Reconciling Cookie Deprecation, the Nigeria Data Protection Act (NDPA 2023), and the GDPR* | [`./papers/paper12-data-protection-affiliate-tracking-ndpa-gdpr`](./papers/paper12-data-protection-affiliate-tracking-ndpa-gdpr) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper13-threat-modeling-aml-payout-gateways`** | *Security Threat Modeling and AML/KYC Compliance for Automated Affiliate Payout Gateways* | [`./papers/paper13-threat-modeling-aml-payout-gateways`](./papers/paper13-threat-modeling-aml-payout-gateways) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper1-multitouch-attribution-ground-truth`** | *Counterfactual Multi-Touch Attribution in Affiliate Marketing: Resolving Heuristic Misallocation via Cooperative Game Theory and Markov Removal Effects* | [`./papers/paper1-multitouch-attribution-ground-truth`](./papers/paper1-multitouch-attribution-ground-truth) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper2-commission-contracts`** | *Optimal Commission Contracts Under Hidden Fraud: A Principal-Agent Analysis of Affiliate Programs* | [`./papers/paper2-commission-contracts`](./papers/paper2-commission-contracts) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper3-affiliate-microentrepreneurship-nigeria`** | *Affiliate Marketing as a Micro-Entrepreneurship Pathway for Nigerian Youth: A Literature and Policy Synthesis* | [`./papers/paper3-affiliate-microentrepreneurship-nigeria`](./papers/paper3-affiliate-microentrepreneurship-nigeria) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper4-multitier-pyramid-boundaries`** | *Multi-Tier Commission Structures vs. Pyramid-Scheme Boundaries: An Economic Mechanism Design and Regulatory Analysis* | [`./papers/paper4-multitier-pyramid-boundaries`](./papers/paper4-multitier-pyramid-boundaries) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper5-fx-transaction-costs-african-payouts`** | *Transaction Costs and Cross-Border Payout Friction in Sub-Saharan Digital Labor: Macroeconomic Indicators of FX Spreads, Mobile Money, and Stablecoin Settlement* | [`./papers/paper5-fx-transaction-costs-african-payouts`](./papers/paper5-fx-transaction-costs-african-payouts) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper6-affiliate-cac-sme-unit-economics`** | *Affiliate Marketing and Customer Acquisition Cost (CAC): A Conceptual Unit-Economics Framework for Capital-Constrained SMEs* | [`./papers/paper6-affiliate-cac-sme-unit-economics`](./papers/paper6-affiliate-cac-sme-unit-economics) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper7-trust-disclosure-consumer-protection`** | *Trust, Agency, and Disclosure: A Systematic Literature Synthesis of Affiliate Consumer Protection in Emerging Digital Markets* | [`./papers/paper7-trust-disclosure-consumer-protection`](./papers/paper7-trust-disclosure-consumer-protection) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper8-platform-labor-beyond-rideshare`** | *Digital Platform Labor Beyond Rideshare: A Comparative Conceptual Framework of Affiliate Marketing versus On-Demand Gig Work in Emerging Economies* | [`./papers/paper8-platform-labor-beyond-rideshare`](./papers/paper8-platform-labor-beyond-rideshare) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper9-telemetry-credit-underwriting`** | *Lending Against Operational Telemetry: Algorithmic Working Capital Underwriting for Fragmented Private Healthcare Providers* | [`./papers/paper9-telemetry-credit-underwriting`](./papers/paper9-telemetry-credit-underwriting) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper10-micro-health-insurance-informal-labor`** | *Micro-Health Insurance for Informal Labor: Actuarial Viability of High-Frequency Micro-Premiums in High-Out-of-Pocket Health Markets* | [`./papers/paper10-micro-health-insurance-informal-labor`](./papers/paper10-micro-health-insurance-informal-labor) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
 
 ---
 
@@ -33,83 +30,65 @@ This repository houses the public replication packages, empirical datasets, and 
 This repository operates as a **modular research monorepo**. Each publication-ready paper is housed in a self-contained subfolder under `papers/` named after its specific topic:
 
 ```
-saviliate-research/
+economics-research/
 ├── .github/workflows/
 │   └── zenodo-subfolder-publish.yml   # Scoped GitHub Action for automated per-paper Zenodo deposits
 ├── papers/
-│   ├── paper1-synthetic-ad-fraud-benchmark/
+│   ├── paper1-multitouch-attribution-ground-truth/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
 │   │   ├── scripts/                   # Simulation scripts, notebooks, and code
 │   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
 │   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
-│   ├── paper2-multitouch-attribution-ground-truth/
+│   ├── paper2-commission-contracts/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
 │   │   ├── scripts/                   # Simulation scripts, notebooks, and code
 │   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
 │   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
-│   ├── paper3-commission-contracts/
+│   ├── paper3-affiliate-microentrepreneurship-nigeria/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
 │   │   ├── scripts/                   # Simulation scripts, notebooks, and code
 │   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
 │   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
-│   ├── paper4-affiliate-microentrepreneurship-nigeria/
+│   ├── paper4-multitier-pyramid-boundaries/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
 │   │   ├── scripts/                   # Simulation scripts, notebooks, and code
 │   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
 │   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
-│   ├── paper5-multitier-pyramid-boundaries/
+│   ├── paper5-fx-transaction-costs-african-payouts/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
 │   │   ├── scripts/                   # Simulation scripts, notebooks, and code
 │   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
 │   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
-│   ├── paper6-fx-transaction-costs-african-payouts/
+│   ├── paper6-affiliate-cac-sme-unit-economics/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
 │   │   ├── scripts/                   # Simulation scripts, notebooks, and code
 │   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
 │   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
-│   ├── paper7-affiliate-cac-sme-unit-economics/
+│   ├── paper7-trust-disclosure-consumer-protection/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
 │   │   ├── scripts/                   # Simulation scripts, notebooks, and code
 │   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
 │   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
-│   ├── paper8-trust-disclosure-consumer-protection/
+│   ├── paper8-platform-labor-beyond-rideshare/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
 │   │   ├── scripts/                   # Simulation scripts, notebooks, and code
 │   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
 │   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
-│   ├── paper9-platform-labor-beyond-rideshare/
+│   ├── paper9-telemetry-credit-underwriting/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
 │   │   ├── scripts/                   # Simulation scripts, notebooks, and code
 │   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
 │   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
-│   ├── paper10-faith-ethics-affiliate-persuasion/
-│   │   ├── README.md                  # Paper replication guide and artifact inventory
-│   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
-│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
-│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
-│   ├── paper11-church-governance-affiliate-models/
-│   │   ├── README.md                  # Paper replication guide and artifact inventory
-│   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
-│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
-│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
-│   ├── paper12-data-protection-affiliate-tracking-ndpa-gdpr/
-│   │   ├── README.md                  # Paper replication guide and artifact inventory
-│   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
-│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
-│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
-│   ├── paper13-threat-modeling-aml-payout-gateways/
+│   ├── paper10-micro-health-insurance-informal-labor/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
 │   │   ├── scripts/                   # Simulation scripts, notebooks, and code
@@ -119,41 +98,3 @@ saviliate-research/
 ├── CITATION.cff                       # Collective research suite citation
 └── README.md                          # Executive dashboard and paper index
 ```
-
----
-
-## Zenodo DOI & Archival Releases
-
-Each paper subfolder is archived on Zenodo with a **permanent Zenodo Concept DOI** representing the work across its lifecycle, alongside versioned snapshot DOIs (`<slug>-v<version>`) corresponding to specific peer-reviewed revisions. Reviewers and readers can access the frozen archival snapshots and cite specific versions directly via the Zenodo badges in the table above or the `CITATION.cff` file inside each paper directory.
-
----
-
-## Replication & Usage Instructions
-
-1. **Clone the Repository:**
-   ```bash
-   git clone https://github.com/igefadele/saviliate-research.git
-   cd saviliate-research
-   ```
-2. **Navigate to the Target Paper Package:**
-   ```bash
-   cd papers/paper1-synthetic-ad-fraud-benchmark
-   ```
-3. **Execute Numerical Models & Reproduce Plots:**
-   Inspect the paper-specific `README.md` for exact dependencies, then execute the replication scripts directly.
-
----
-
-## Citation
-
-```bibtex
-@misc{fadele2026_saviliate_suite,
-  title={Ad-Fraud Detection, Attribution Modeling & Affiliate Economics Suite},
-  author={Fadele, Ige Amos},
-  year={2026},
-  howpublished={\url{https://github.com/igefadele/saviliate-research}}
-}
-```
-
----
-*Maintained under Open Science principles for rigorous academic verification and algorithmic reproducibility.*
